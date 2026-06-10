@@ -35,4 +35,19 @@ I'm a third-year Information and Communication Technology Engineering student at
 
 ---
 
+## Featured Projects
+
+> ### **[SOC-Homelab](https://github.com/hamzaalshaheen/SOC-homelab)**
+>
+> Built a zero-trust Security Operations Center (SOC) and malware analysis lab on Proxmox VE, simulating enterprise attack and defense workflows within a fully isolated virtual environment.
+>
+> **Key Technologies:** Proxmox VE, OPNsense, Wazuh SIEM, Tailscale, Kali Linux, Windows VM, Turnkey (NAS).
+>
+> **Core Capabilities:**
+> - Designed a micro-segmented network with isolated attack and production zones.
+> - Performed vulnerability assessments, offensive security testing, and malware detonation in a controlled environment.
+> - Implemented centralized security monitoring and threat detection with Wazuh SIEM.
+> - Enabled secure remote administration using Tailscale and Microsoft RDP.
+
+
 [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hamzaalshaheen&show_icons=true&theme=default)](https://github.com/hamzaalshaheen)
