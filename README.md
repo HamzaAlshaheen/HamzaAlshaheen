@@ -3,9 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-alshaheen?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 [![Email](https://img.shields.io/badge/Email-%23D14836.svg?&style=flat&logo=gmail&logoColor=white)](mailto:hamzaalshaheen718@gmail.com)
 
-I'm a third-year Information and Communication Technology Engineering student at Jyväskylä University of Applied Sciences (JAMK). I am passionate about defending digital infrastructure, translating raw telemetry into actionable insights, and proactively hunting threats.
-
- I engineered and currently manage a Zero-Trust Hybrid-SOC Homelab (Proxmox, OPNsense, Wazuh SIEM) to actively simulate, detect, and mitigate real-world cyber attacks.
+Final-stage ICT Engineering student at JAMK specializing in cybersecurity and SOC operations. I combine hands-on defensive security managing a Zero-Trust Hybrid-SOC Homelab (Proxmox, OPNsense, Wazuh SIEM) for threat detection and log analysis with strong IT user support, system troubleshooting, and clear technical communication.
 
 ---
 # **Core Competencies**
